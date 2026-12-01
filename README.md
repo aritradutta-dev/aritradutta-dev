@@ -69,16 +69,22 @@ This is where I explore it, break things, and leave a few useful traces.</samp><
 
 <br />
 
-<h3><samp>03 / signal.trace</samp></h3>
+<h3><samp>03 / contribution.stats</samp></h3>
 
-<p><samp>Contribution activity / last 31 days<br />
-Even a quiet terminal leaves a signal.</samp></p>
+<p><samp>A year of contributions. One hungry snake.<br />
+Every square leaves a trace.</samp></p>
 
 <a href="https://github.com/aritradutta-dev?tab=overview">
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aritradutta-dev&amp;bg_color=0A0A0A&amp;color=A3A3A3&amp;title_color=E5E5E5&amp;line=D4D4D4&amp;point=C8B775&amp;area_color=737373&amp;area=true&amp;hide_border=false&amp;border_color=303030&amp;radius=6&amp;height=300&amp;days=31&amp;grid=false&amp;custom_title=GHOST%20%2F%20CONTRIBUTION%20SIGNAL" alt="Aritra Dutta's GitHub contribution activity over the last 31 days, shown as a white and gray signal trace with soft yellow points on black. Click to view the GitHub contribution overview." width="100%" />
+  <img
+    src="https://raw.githubusercontent.com/aritradutta-dev/aritradutta-dev/output/github-contribution-snake.gif"
+    alt="Black-and-white contribution calendar with a red animated snake"
+    width="100%"
+  />
 </a>
 
-<p align="right"><samp>source: GitHub activity &nbsp; / &nbsp; every trace starts somewhere</samp></p>
+<p align="right">
+  <samp>grayscale contributions / red snake / refreshed daily</samp>
+</p>
 
 <br />
 
